@@ -105,10 +105,11 @@ export default function Hero() {
             </div>
             <div className={styles.portraitWrap}>
               <Image
-                src="/profile.jpg"
+                src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/profile.jpg`}
                 alt="Portrait of Robin (Ajit Pawara)"
                 fill
                 priority
+                unoptimized
                 sizes="(max-width: 1100px) 90vw, 40vw"
                 className={styles.portrait}
               />
