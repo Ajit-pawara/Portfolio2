@@ -6,7 +6,7 @@ Built with a dark editorial "Neo-Human Futurism" aesthetic, smooth motion, and a
 
 ## Live / Repo
 - Repo: https://github.com/Ajit-pawara/Portfolio2
-- (Deploy link): add after deployment
+- (Deploy link): https://ajit-pawara.github.io/Portfolio2/
 
 ## Tech Stack
 - **Next.js 14** (App Router)
