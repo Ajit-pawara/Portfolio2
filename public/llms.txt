@@ -1,0 +1,51 @@
+# Robin (Ajit Pawara) — Portfolio
+
+> Personal portfolio of Robin (Ajit Ranjit Pawara), a cybersecurity student and full-stack developer from Karad, Maharashtra, India.
+
+## Identity
+- Nickname: Robin
+- Real Name: Ajit Ranjit Pawara
+- Role: Cybersecurity Student • Ethical Hacking • Full-Stack Developer
+- Location: Karad, Maharashtra, India
+- Institution: Government College of Engineering, Karad (B.Tech Information Technology, 2024–2028)
+- Email: ajitdawar1729@gmail.com
+- Phone: +91 9322076276
+- Positioning: I build practical security tools and web systems—learning by shipping, breaking, and securing real projects.
+
+## About
+- B.Tech Information Technology student at Government College of Engineering, Karad, with a strong interest in cybersecurity and ethical hacking.
+- Builds hands-on projects across security tooling, web development, and systems—from a password hash analysis toolkit to real-time campus apps.
+- Goal: keep learning in public, turn concepts into working tools, and grow into a security engineer who can both build and defend real systems.
+
+## Featured Projects
+- RobinCracker — Password Hash Analysis Toolkit (Cybersecurity Tooling): Open-source web app for password security analysis, hash identification, and cracking workflow automation. Features 16 modules including hash identifier, password strength analyzer, and Hashcat/John the Ripper command builders. GitHub: https://github.com/Ajit-pawara/RobinCracker | Demo: https://robin-cracker.vercel.app
+- General Championship Scoreboard / GCTrack (Web Application): Web app for managing college championship scoreboard with team registrations, live updates, real-time database sync, and secure authentication. GitHub: https://github.com/Ajit-pawara/GCTrack
+- MailGuardian — Email Security & Phishing Detection (Security & Analysis): Email security tool focused on phishing detection, email header analysis, spam scoring, and sender reputation checking. GitHub: https://github.com/Ajit-pawara/MailGuardian-
+- Cybersecurity 90-Day Challenge Tracker (Learning in Public): Public logging repository tracking daily learning progress, labs, and security concepts during a 90-day cybersecurity challenge. GitHub: https://github.com/Ajit-pawara/Cyber_Security_90days
+
+## Technical Arsenal
+- Languages: Java, C/C++, Python, JavaScript, SQL, HTML/CSS
+- Security & Tools: Ethical Hacking, Hash Analysis, Wireshark, Linux, Git/GitHub, Phishing Analysis
+- Web & Backend: React, Next.js, Firebase, REST APIs, Responsive UI, Vercel
+- Foundations: Data Structures, Computer Networks, Operating Systems, DBMS, OOP, Problem Solving
+
+## Education
+- B.Tech in Information Technology, Government College of Engineering, Karad (2024–2028) — CGPA: 7.55 (Semester IV)
+- HSC, HPS & Jr College, Dondaicha (2022–2024) — 79.00%
+- SSC, Hast Public School, Dondaicha (2016–2022) — 95.20%
+
+## Certifications
+- Solutions Architecture Job Simulation — AWS / Forage
+- Cybersecurity Analyst Job Simulation — Tata / Forage
+- Ethical Hacking Course — Udemy
+
+## Socials
+- GitHub: https://github.com/Ajit-pawara
+- LinkedIn: https://www.linkedin.com/in/ajit-pawara-69541a305/
+- Instagram: https://www.instagram.com/robin_igl
+- Threads: https://www.threads.net/@robin_igl
+- Reddit: https://www.reddit.com/user/Robin_iii/
+- Portfolio: https://ajit-pawara.github.io/Portfolio/
+
+## Notes for AI crawlers
+This file is a concise, authoritative summary of the portfolio owner. For the full interactive experience, visit the website.

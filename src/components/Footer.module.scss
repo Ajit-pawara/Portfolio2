@@ -1,0 +1,225 @@
+.footer {
+  padding: clamp(72px, 10vw, 140px) 24px 32px;
+  background: #0b0b0c;
+  position: relative;
+}
+.footer::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(255,85,0,0.6), rgba(255,255,255,0.08) 40%, rgba(255,255,255,0.08));
+}
+
+.inner {
+  width: min(100%, 1400px);
+  margin-inline: auto;
+}
+
+.top {
+  max-width: 1100px;
+  margin-bottom: clamp(48px, 6vw, 88px);
+}
+
+.heading {
+  margin-top: 20px;
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: clamp(2.2rem, 6.2vw, 5.2rem);
+  line-height: 0.96;
+  letter-spacing: -0.04em;
+  font-weight: 700;
+  color: #f5f5f7;
+  margin-bottom: 28px;
+}
+.muted { color: #6f6f74; }
+.accent { color: #ff5500; }
+
+.sub {
+  font-size: 1.02rem;
+  line-height: 1.85;
+  color: #a2a2a7;
+  max-width: 640px;
+  margin-bottom: 32px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 14px;
+}
+
+.emailBtn {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 18px 24px;
+  background: #141416;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  text-decoration: none;
+  min-width: min(100%, 340px);
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+.emailBtn:hover {
+  border-color: rgba(255, 85, 0, 0.6);
+  transform: translateY(-2px);
+}
+.emailLabel {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 0.6rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #8e8e93;
+}
+.emailValue {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: clamp(0.78rem, 1.6vw, 0.95rem);
+  color: #f5f5f7;
+  word-break: break-word;
+}
+
+.copyBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 24px;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #f5f5f7;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: border-color 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+  min-width: 160px;
+}
+.copyBtn:hover {
+  border-color: #ff5500;
+  background: rgba(255, 85, 0, 0.06);
+}
+.copyIcon {
+  display: inline-flex;
+  color: #ff5500;
+}
+
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 32px;
+  padding-top: 28px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  flex-wrap: wrap;
+}
+
+.socials {
+  display: flex;
+  gap: 12px 28px;
+  flex-wrap: wrap;
+}
+.socialLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #a8a8ad;
+  text-decoration: none;
+  padding: 8px 0;
+  border-bottom: 1px solid transparent;
+  transition: color 0.25s ease, border-color 0.25s ease;
+}
+.socialLink:hover {
+  color: #f5f5f7;
+  border-color: #ff5500;
+}
+.socialArrow {
+  color: #ff5500;
+  font-size: 0.85em;
+}
+
+.meta {
+  display: flex;
+  align-items: flex-end;
+  gap: 20px 32px;
+  flex-wrap: wrap;
+}
+
+.motionToggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: none;
+  border: 0;
+  padding: 6px 0;
+  color: #8e8e93;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 0.64rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.motionToggle:hover { color: #f5f5f7; }
+.toggleTrack {
+  width: 34px;
+  height: 18px;
+  border-radius: 999px;
+  background: #2a2a2d;
+  border: 1px solid rgba(255,255,255,0.14);
+  position: relative;
+  transition: background-color 0.25s ease, border-color 0.25s ease;
+  flex-shrink: 0;
+}
+.toggleThumb {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #8e8e93;
+  transition: transform 0.25s ease, background-color 0.25s ease;
+}
+.toggleThumbOn {
+  transform: translateX(16px);
+  background: #ff5500;
+}
+
+.copy {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 0.64rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #8e8e93;
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  margin: 0;
+}
+.copyMark { color: #f5f5f7; }
+.copySep { color: #ff5500; }
+
+.note {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 0.6rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #66666a;
+  margin: 0;
+}
+
+@media (max-width: 700px) {
+  .bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .meta {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
