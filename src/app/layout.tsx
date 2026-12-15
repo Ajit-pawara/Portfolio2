@@ -23,7 +23,7 @@ const mono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://ajit-pawara.github.io"),
+  metadataBase: new URL("https://ajit-pawara.github.io/Portfolio2"),
   title: site.title,
   description: site.description,
   keywords: [

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ajit-pawara.github.io/sitemap.xml
+Sitemap: https://ajit-pawara.github.io/Portfolio2/sitemap.xml

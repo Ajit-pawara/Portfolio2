@@ -51,13 +51,19 @@ Most content is centralized in:
 - `public/robots.txt` — sitemap/domain
 
 ## Deploy
-### Vercel (recommended for Next.js)
+### GitHub Pages (configured)
+This repo includes a GitHub Actions workflow (`.github/workflows/deploy.yml`) for static export deployment.
+
+1. Go to **Repo Settings → Pages**
+2. Set **Source** to **GitHub Actions**
+3. Push to `main` (or run the workflow manually)
+
+The site will be live at: `https://ajit-pawara.github.io/Portfolio2/`
+
+### Vercel (alternative)
 1. Import this GitHub repo in Vercel
 2. Framework preset: Next.js
 3. Deploy
-
-### GitHub Pages (static export)
-If you want GitHub Pages, configure Next.js for static export (`output: "export"`) and deploy the `out/` folder via GitHub Actions.
 
 ## Author
 **Robin (Ajit Ranjit Pawara)**
